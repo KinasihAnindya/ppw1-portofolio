@@ -35,10 +35,10 @@ HTML | CSS | JavaScript | PHP | MySQL
 # Screenshot
 
 1. Tugas CRUD Mahasiswa
-![CRUD Mahasiswa](bab-13-php-dan-database/screenshot.png)
+![CRUD Mahasiswa](bab-13-php%20dan%20database/CRUDMahasiswa.png)
 
 2. Konversi Nilai
-![Konversi Nilai](bab-13-php-dan-database/KonversiNilai.png)
+![Konversi Nilai](bab-13-php%20dan%20database/KonversiNilai.png)
 
 3. Form Pendataan Mahasiswa
-![Form Pendataan Mahasiswa](bab-13-php-dan-database/FormPendataanMahasiswa.png)
+![Form Pendataan Mahasiswa](bab-13-php%20dan%20database/FormPendataanMahasiswa.png)
