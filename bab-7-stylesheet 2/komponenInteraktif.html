@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animation & Transition</title>
+</head>
+<body>
+ 
+    <main class="container fade-in">
+ 
+        <h1 class="page-title">Animation & Transition</h1>
+
+        <section class="section">
+            <p class="section-label">01 — Buttons</p>
+ 
+            <button class="btn btn-fill">Fill Transition</button>
+ 
+            <button class="btn btn-lift">Lift on Hover</button>
+ 
+            <button class="btn btn-outline">Outline Slide</button>
+        </section>
+
+        <section class="section">
+            <p class="section-label">02 — Loading Spinner</p>
+            <div class="spinner"></div>
+        </section>
+ 
+        <section class="section">
+            <p class="section-label">03 — Flip Card (hover me)</p>
+            <div class="flip-wrapper">
+                <div class="flip-card">
+                    <div class="flip-front">
+                        <span class="flip-icon">🧑‍💼</span>
+                        <p class="flip-name">Anindya P. K.</p>
+                        <p class="flip-role">System Analyst</p>
+                    </div>
+                    <div class="flip-back">
+                        <p class="flip-stat">10 Projects</p>
+                        <p class="flip-stat">700 Followers</p>
+                        <p class="flip-stat">4.9 ★ Rating</p>
+                        <button class="btn btn-fill" style="margin-top: 12px; font-size: 12px; padding: 8px 20px;">Follow</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+ 
+    </main>
+ 
+</body>
+</html>
+ 
+<style>
+    :root {
+        --blue:        #2563eb;
+        --blue-dark:   #1d4ed8;
+        --blue-light:  #dbeafe;
+        --text:        #1e293b;
+        --text-muted:  #64748b;
+        --border:      #e2e8f0;
+        --bg:          #f8fafc;
+        --white:       #ffffff;
+        --shadow:      0 4px 16px rgba(37, 99, 235, 0.18);
+        --radius:      12px;
+        --transition:  0.25s ease;
+    }
+ 
+    *, *::before, *::after { box-sizing: border-box; }
+ 
+    body {
+        margin: 0;
+        background: var(--bg);
+        font-family: Arial, Helvetica, sans-serif;
+        color: var(--text);
+    }
+ 
+    .container {
+        max-width: 600px;
+        margin: 0 auto;
+        padding: 60px 24px;
+    }
+ 
+    .page-title {
+        font-size: 28px;
+        font-weight: 700;
+        color: var(--blue);
+        margin: 0 0 48px;
+        letter-spacing: -0.5px;
+    }
+ 
+    .section {
+        margin-bottom: 52px;
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+    }
+ 
+    .section-label {
+        font-size: 11px;
+        font-weight: 700;
+        letter-spacing: 1.5px;
+        text-transform: uppercase;
+        color: var(--text-muted);
+        margin: 0;
+        padding-bottom: 12px;
+        border-bottom: 1px solid var(--border);
+    }
+ 
+    .btn {
+        display: inline-block;
+        padding: 11px 28px;
+        border-radius: 900px;
+        font-size: 14px;
+        font-weight: 600;
+        font-family: Arial, Helvetica, sans-serif;
+        cursor: pointer;
+        border: 2px solid var(--blue);
+        width: fit-content;
+    }
+ 
+    .btn-fill {
+        background: var(--blue);
+        color: var(--white);
+        transition:
+            background var(--transition),
+            border-color var(--transition);
+    }
+ 
+    .btn-fill:hover {
+        background: var(--blue-dark);
+        border-color: var(--blue-dark);
+    }
+ 
+    .btn-lift {
+        background: var(--white);
+        color: var(--blue);
+        transition:
+            transform var(--transition),
+            box-shadow var(--transition);
+    }
+ 
+    .btn-lift:hover {
+        transform: translateY(-4px);
+        box-shadow: var(--shadow);
+    }
+ 
+    .btn-outline {
+        background: var(--white);
+        color: var(--blue);
+        position: relative;
+        overflow: hidden;
+        z-index: 0;
+        transition: color var(--transition);
+    }
+ 
+    .btn-outline::before {
+        content: '';
+        position: absolute;
+        inset: 0;
+        background: var(--blue);
+        transform: translateX(-100%);
+        transition: transform var(--transition);
+        z-index: -1;
+    }
+ 
+    .btn-outline:hover::before {
+        transform: translateX(0);
+    }
+ 
+    .btn-outline:hover {
+        color: var(--white);
+    }
+ 
+    .spinner {
+        width: 40px;
+        height: 40px;
+        border: 3px solid var(--blue-light);
+        border-top-color: var(--blue);
+        border-radius: 50%;
+        animation: spin 0.8s linear infinite;
+    }
+ 
+    @keyframes spin {                           
+        to { transform: rotate(360deg); }
+    }
+ 
+    .fade-in {
+        animation: fadeIn 0.6s ease both;
+    }
+ 
+    @keyframes fadeIn {                         
+        from { opacity: 0; transform: translateY(12px); }
+        to   { opacity: 1; transform: translateY(0); }
+    }
+
+    .flip-wrapper {
+        perspective: 800px;  
+    }
+ 
+    .flip-card {
+        width: 220px;
+        height: 260px;
+        position: relative;
+        transform-style: preserve-3d;
+        transition: transform 0.6s ease;    
+        cursor: pointer;
+    }
+ 
+    .flip-wrapper:hover .flip-card {
+        transform: rotateY(180deg);           
+    }
+ 
+    .flip-front,
+    .flip-back {
+        position: absolute;
+        inset: 0;
+        border-radius: var(--radius);
+        border: 1px solid var(--border);
+        background: var(--white);
+        backface-visibility: hidden;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 6px;
+        padding: 24px;
+    }
+ 
+    .flip-back {
+        transform: rotateY(180deg);
+        background: var(--blue);
+        border-color: var(--blue);
+    }
+ 
+    .flip-icon   { font-size: 40px; }
+ 
+    .flip-name {
+        font-size: 15px;
+        font-weight: 700;
+        color: var(--text);
+        margin: 4px 0 0;
+    }
+ 
+    .flip-role {
+        font-size: 12px;
+        color: var(--text-muted);
+        margin: 0;
+    }
+ 
+    .flip-stat {
+        font-size: 13px;
+        font-weight: 600;
+        color: var(--white);
+        margin: 0;
+    }
+</style>

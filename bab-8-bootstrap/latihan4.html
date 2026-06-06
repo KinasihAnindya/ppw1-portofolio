@@ -1,0 +1,116 @@
+<nav class="navbar navbar-expand-lg bg-dark navbar-dark">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="#">WebKu</a>
+
+    <button
+      class="navbar-toggler"
+      type="button"
+      data-bs-toggle="collapse"
+      data-bs-target="#navMenu"
+    >
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item">
+          <a class="nav-link active" href="#">Beranda</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Tentang</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Kontak</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<button class="btn btn-outline-primary">Outline Primary</button>
+
+<button class="btn btn-primary btn-sm">Kecil</button>
+<button class="btn btn-primary btn-lg">Besar</button>
+
+<button class="btn btn-primary w-100">Tombol Penuh</button>
+
+<div class="card" style="max-width: 350px;">
+  <img src="gambar.jpg" class="card-img-top" alt="Foto">
+
+  <div class="card-body">
+    <h5 class="card-title">Judul Card</h5>
+    <p class="card-text">Deskripsi singkat konten card ini.</p>
+    <a href="#" class="btn btn-primary">Selengkapnya</a>
+  </div>
+
+  <div class="card-footer text-muted">
+    <small>Diposting 2 hari lalu</small>
+  </div>
+</div>
+
+<div class="row row-cols-1 row-cols-md-3 g-4">
+  <div class="col">
+    <div class="card h-100">...</div>
+  </div>
+  <div class="col">
+    <div class="card h-100">...</div>
+  </div>
+  <div class="col">
+    <div class="card h-100">...</div>
+  </div>
+</div>
+
+<h4>
+  Pesan Masuk
+  <span class="badge bg-secondary">12</span>
+</h4>
+
+<div class="alert alert-success" role="alert">
+  <strong>Berhasil!</strong> Data telah disimpan.
+</div>
+
+<div class="alert alert-danger alert-dismissible fade show" role="alert">
+  Terjadi kesalahan.
+  <button
+    type="button"
+    class="btn-close"
+    data-bs-dismiss="a
+
+<!-- Tombol pemicu modal →
+<button
+  class="btn btn-primary"
+  data-bs-toggle="modal"
+  data-bs-target="#modalKonfirmasi"
+>
+  Hapus Data
+</button>
+
+<div class="modal fade" id="modalKonfirmasi" tabindex="-1">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">Konfirmasi Hapus</h5>
+        <button
+          type="button"
+          class="btn-close"
+          data-bs-dismiss="modal"
+        ></button>
+      </div>
+
+      <div class="modal-body">
+        Apakah Anda yakin ingin menghapus data ini?
+      </div>
+
+      <div class="modal-footer">
+        <button
+          type="button"
+          class="btn btn-secondary"
+          data-bs-dismiss="modal"
+        >
+          Batal
+        </button>
+        <button type="button" class="btn btn-danger">Hapus</button>
+      </div>
+    </div>
+  </div>
+</div>

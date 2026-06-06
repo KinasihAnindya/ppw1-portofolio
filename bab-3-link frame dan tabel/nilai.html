@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Dashboard Mahasiswa</title>
+        <style>
+            body {
+                margin: 0;
+                font-family: Arial, sans-serif;
+                background-color: #f5f5f5;
+                color: #333;
+            }
+
+            header {
+                background-color: #485696;
+                color: white;
+                padding: 20px 30px;
+            }
+
+            header h1 { margin: 0; font-size: 1.4rem; }
+            header p  { margin: 5px 0 0; font-size: 0.9rem; opacity: 0.8; }
+
+            nav {
+                background-color: #3a4578;
+                padding: 0 30px;
+            }
+
+            nav ul {
+                list-style: none;
+                margin: 0;
+                padding: 0;
+                display: flex;
+                justify-content: center;
+            }
+
+            nav li a {
+                display: block;
+                padding: 12px 18px;
+                text-decoration: none;
+                color: rgba(255,255,255,0.75);
+                font-size: 0.85rem;
+            }
+
+            nav li a:hover, nav li a.active {
+                color: white;
+                background-color: rgba(255,255,255,0.1);
+            }
+
+            main {
+                padding: 24px 30px;
+                box-sizing: border-box;
+            }
+
+            section {
+                display: flex;
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            article {
+                background: white;
+                border-radius: 8px;
+                padding: 20px;
+                border: 1px solid #ddd;
+                box-shadow: 0 1px 4px rgba(0,0,0,0.06);
+            }
+
+            article h2 {
+                margin: 0 0 16px;
+                font-size: 1rem;
+                color: #485696;
+                border-bottom: 2px solid #485696;
+                padding-bottom: 8px;
+            }
+
+            table {
+                width: 100%;
+                border-collapse: collapse;
+                font-size: 0.88rem;
+            }
+
+            table th {
+                background-color: #485696;
+                color: white;
+                padding: 10px 14px;
+                text-align: left;
+                font-weight: bold;
+            }
+
+            table td {
+                padding: 10px 14px;
+                border-bottom: 1px solid #eee;
+                color: #444;
+            }
+
+            table tr:last-child td {
+                border-bottom: none;
+            }
+
+            table tr:nth-child(even) {
+                background-color: #f9f9f9;
+            }
+
+            table tr:hover {
+                background-color: #f0f3ff;
+            }
+
+            /* warna grade */
+            .grade-a    { color: #2e7d32; font-weight: bold; }
+            .grade-ab   { color: #485696; font-weight: bold; }
+            .grade-amin { color: #1565c0; font-weight: bold; }
+
+            footer {
+                background-color: #485696;
+                color: rgba(255,255,255,0.8);
+                text-align: center;
+                padding: 12px;
+                font-size: 0.82rem;
+                margin-top: 10px;
+            }
+
+            footer {
+                background-color: #485696;
+                color: rgba(255,255,255,0.8);
+                text-align: center;
+                padding: 12px;
+                font-size: 0.82rem;
+                margin-top: 10px;
+            }
+        </style>
+    </head>
+    <body>
+        <header>
+            <div class="header-inner">
+                <div class="header-left">
+                    <h1>Dashboard Mahasiswa</h1>
+                    <p>Selamat Datang, Anindya Pandu Kinasih!</p>
+                </div>
+            </div>
+        </header>
+
+        <nav class="navbar">
+            <ul>
+                <li><a href="dashboard.html">Beranda</a></li>
+                <li><a href="nilai.html">Nilai</a></li>
+            </ul>
+        </nav>
+
+        <main>
+            <section>
+                <article>
+                    <h2>Nilai Mahasiswa</h2>
+                    <table>
+                        <tr>
+                            <th>No</th>
+                            <th>Mata Kuliah</th>
+                            <th>Grade</th>
+                            <th>Poin</th>
+                        </tr>
+                        <tr>
+                            <td>1</td>
+                            <td>Praktikum Pemrograman Komputer</td>
+                            <td>A</td>
+                            <td>4.0</td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td>Praktikum Desain Elementer</td>
+                            <td>A-</td>
+                            <td>3.75</td>
+                        </tr>
+                        <tr>
+                            <td>3</td>
+                            <td>Praktikum Basis Data</td>
+                            <td>A/B</td>
+                            <td>3.5</td>
+                        </tr>
+                        <tr>
+                            <td>4</td>
+                            <td>Basis Data</td>
+                            <td>A-</td>
+                            <td>3.75</td>
+                        </tr>
+                        <tr>
+                            <td>5</td>
+                            <td>Praktikum Pemrograman Web</td>
+                            <td>A</td>
+                            <td>4.0</td>
+                        </tr>
+                        <tr>
+                            <td>6</td>
+                            <td>Praktikum Pemrograman Berorientasi Objek</td>
+                            <td>A-</td>
+                            <td>3.75</td>
+                        </tr>
+                        <tr>
+                            <td>7</td>
+                            <td>Aljabar Vektor dan Matriks</td>
+                            <td>A/B</td>
+                            <td>3.5</td>
+                        </tr>
+                        <tr>
+                            <td>8</td>
+                            <td>Statistika</td>
+                            <td>A-</td>
+                            <td>3.75</td>
+                        </tr>
+                    </table>
+                </article>
+            </section>
+        </main>
+        <footer>2026 Dashboard Mahasiswa | Universitas Gadjah Mada</footer>
+    </body>
+</html>

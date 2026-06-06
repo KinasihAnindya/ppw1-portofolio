@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Art Festival Forms</title>
+    </head>
+    <body>
+        <h1>Formulir Pendaftaran Art Festival 2030</h1>
+        <h2>Cabang Lomba Poster Digital</h2>
+        <br>
+
+        <center>
+            <img src="formimage.png"
+            alt="Art Festival Forms Header"
+            class="header-image">
+        </center>
+        <br>
+
+        <div class="container">
+        <form action="terimakasih.html">
+
+            <fieldset>
+                <legend>Data Diri</legend>
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+                <br>
+
+                <label for="namalengkap">Nama Lengkap:</label>
+                <input type="text" id="namalengkap" name="namalengkap">
+                <br>
+
+                <label for="nomortelepon">Nomor Telepon:</label>
+                <input type="tel" id="nomortelepon" name="nomortelepon" placeholder="081-2345-678">
+                <br>
+
+                <input type="text" id="kota" name="kota" list="daftarkota" placeholder="Ketik nama kota: ">
+                <datalist id="daftarkota">
+                    <option value="Jakarta"></option>
+                    <option value="Bandung"></option>
+                    <option value="Yogyakarta"></option>
+                    <option value="Surabaya"></option>
+                </datalist>
+            </fieldset>
+
+            <fieldset>
+                <legend>Data Karya</legend>
+                <label for="subtema">Subtema yang Dipilih:</label>
+                <select id="subtema" name="subtema">
+                    <optgroup label="Budaya">
+                        <option value="budaya1">Keberagaman Budaya Nusantara</option>
+                        <option value="budaya2">Pelestarian Budaya Lokal</option>
+                    </optgroup>
+
+                    <optgroup label="Teknologi">
+                        <option value="budaya1">Pemanfaatan AI di Era Digital</option>
+                        <option value="budaya2">Kreativitas di Era AI</option>
+                    </optgroup>
+                </select>
+                <br>
+
+                <label for="judul">Judul Karya:</label>
+                <input type="text" id="judul" name="judul">
+                <br>
+
+                <label for="tanggalkarya">Tanggal Pembuatan Karya:</label>
+                <input type="date" id="tanggalkarya" name="tanggalkarya">
+                <br>
+            
+                <div class="contoh-karya-wrap">
+                    <label for="contohkarya">Contoh Layout Karya</label>
+                    <img src="Logo.png" alt="Contoh Karya" class="contoh-karya">
+                </div>
+            
+            <label for="uploadkarya">Unggah File Karya:</label>
+            <input type="file" id="uploadkarya" 
+            name="uploadkarya" oninput="namafile.value = this.files[0].name">
+
+            File dipilih: <output id="namafile">Belum Ada File</output>
+            <br>
+
+            </fieldset>
+
+            <fieldset>
+                <legend>Konfirmasi Pengunggahan</legend>
+                <label for="promosi">Unggah Bukti Kampanye Karya:</label>
+                <input type="url" id="promosi" name="promosi">
+                <br>
+
+                <input type="checkbox" id="setuju" name="setuju">
+                <label for="setuju">Saya menyatakan bahwa data yang saya isi sudah benar dan dapat dipertanggungjawabkan.</label>
+                <br>
+            </fieldset>
+
+            <input type="submit" value="Submit">
+        </form>
+        </div>
+    </body>
+</html>
+
+<style>
+            body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6fb;
+            margin: 0;
+            padding: 0;
+        }
+
+        h1, h2 {
+            text-align: center;
+        }
+        .header-image {
+            width: 100%;
+            max-width: 500px;
+            border-radius: 20px;
+        }
+        .container {
+            width: 90%;
+            max-width: 700px;
+            margin: 30px auto;
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        .contoh-karya-wrap {
+            display: flex;
+            flex-direction: column;
+            margin: bottom 15px;
+            align-items: center;
+        }
+        .contoh-karya {
+            width: 40%;
+        max-width: 200px;
+        border-radius: 8px;
+        margin-bottom: 10px;
+        }
+
+        label {
+            font-weight: bold;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 8px;
+            margin: 6px 0 15px 0;
+            border-radius: 6px;
+            border: 1px solid #ccc;
+            box-sizing: border-box;
+        }
+
+        input[type="checkbox"] {
+            width: auto;
+            margin-right: 8px;
+        }
+
+        input[type="submit"] {
+            background-color: #6a5acd;
+            color: white;
+            border: none;
+            padding: 10px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        input[type="submit"]:hover {
+            background-color: #5a4acb;
+        }
+        </style>

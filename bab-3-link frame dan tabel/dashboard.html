@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Dashboard Mahasiswa</title>
+        <style>
+            body {
+                margin: 0;
+                font-family: Arial, sans-serif;
+                background-color: #f5f5f5;
+                color: #333;
+            }
+
+            header {
+                background-color: #485696;
+                color: white;
+                padding: 20px 30px;
+            }
+
+            header h1 { margin: 0; font-size: 1.4rem; }
+            header p  { margin: 5px 0 0; font-size: 0.9rem; opacity: 0.8; }
+
+            nav {
+                background-color: #3a4578;
+                padding: 0 30px;
+            }
+
+            nav ul {
+                list-style: none;
+                margin: 0;
+                padding: 0;
+                display: flex;
+                justify-content: center;
+            }
+
+            nav li a {
+                display: block;
+                padding: 12px 18px;
+                text-decoration: none;
+                color: rgba(255,255,255,0.75);
+                font-size: 0.85rem;
+            }
+
+            nav li a:hover {
+                color: white;
+                background-color: rgba(255,255,255,0.1);
+            }
+
+            main {
+                display: flex;
+                gap: 20px;
+                padding: 24px 30px;
+                box-sizing: border-box;
+            }
+
+            section {
+                flex: 2;
+                display: flex;
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            article {
+                background: white;
+                border-radius: 8px;
+                padding: 20px;
+                border: 1px solid #ddd;
+                box-shadow: 0 1px 4px rgba(0,0,0,0.06);
+            }
+
+            article h2 {
+                margin: 0 0 14px;
+                font-size: 1rem;
+                color: #485696;
+                border-bottom: 2px solid #485696;
+                padding-bottom: 8px;
+            }
+
+            article p {
+                font-size: 0.88rem;
+                margin: 8px 0;
+                color: #444;
+            }
+
+            article table {
+                width: 100%;
+                border-collapse: collapse;
+                font-size: 0.85rem;
+            }
+
+            article table th {
+                text-align: left;
+                padding: 7px 10px;
+                color: #485696;
+                border-bottom: 2px solid #485696;
+            }
+
+            article table td {
+                padding: 7px 10px;
+                color: #444;
+                border-bottom: 1px solid #eee;
+            }
+
+            article table tr.deadline td {
+                color: #c0392b;
+                font-weight: bold;
+            }
+
+            aside {
+                flex: none;
+                width: 240px;
+                background: white;
+                border-radius: 8px;
+                padding: 20px;
+                border: 1px solid #ddd;
+                box-shadow: 0 1px 4px rgba(0,0,0,0.06);
+                align-self: flex-start;
+            }
+
+            aside h3 {
+                margin: 0 0 14px;
+                font-size: 1rem;
+                color: #485696;
+                border-bottom: 2px solid #485696;
+                padding-bottom: 8px;
+            }
+
+            aside table {
+                width: 100%;
+                border-collapse: collapse;
+                font-size: 0.85rem;
+            }
+
+            aside table td {
+                padding: 6px 4px;
+                color: #444;
+                vertical-align: top;
+            }
+
+            aside table td:first-child {
+                color: #485696;
+                font-weight: bold;
+                white-space: nowrap;
+                width: 70px;
+            }
+
+            footer {
+                background-color: #485696;
+                color: rgba(255,255,255,0.8);
+                text-align: center;
+                padding: 12px;
+                font-size: 0.82rem;
+                margin-top: 10px;
+            }
+        </style>
+    </head>
+    <body>
+        <header>
+            <div class="header-inner">
+                <div class="header-left">
+                    <h1>Dashboard Mahasiswa</h1>
+                    <p>Selamat Datang, Anindya Pandu Kinasih!</p>
+                </div>
+            </div>
+        </header>
+
+        <nav class="navbar">
+            <ul>
+                <li><a href="dashboard.html">Beranda</a></li>
+                <li><a href="nilai.html">Nilai</a></li>
+            </ul>
+        </nav>
+
+        <main>
+            <section>
+                <article>
+                    <h2>Jadwal Hari Ini</h2>
+                    <p>07.15 - 10.55 : Praktikum Pemrograman Web</p>
+                    <p>12.15 - 13.55 : Pemrograman Berorientasi Objek</p>
+                    <p>14.15 - 15.55 : Analisis Algoritma</p>
+                </article>
+
+                <article>
+                    <h2>Pengumuman</h2>
+                    <p>📢 Saat bulan puasa, kelas dimulai pukul 08.00.</p>
+                    <p>📢 Satuan kredit semester kelas praktikum menjadi 40 Menit per SKS.</p>
+                </article>
+
+                <article>
+                    <h2>Agenda Minggu Ini</h2>
+                    <table>
+                        <tr>
+                            <th>Hari</th>
+                            <th>Tanggal</th>
+                            <th>Kegiatan</th>
+                        </tr>
+                        <tr>
+                            <td>Senin</td>
+                            <td>2 Maret</td>
+                            <td>Praktikum Pemrograman Web</td>
+                        </tr>
+                        <tr>
+                            <td>Selasa</td>
+                            <td>3 Maret</td>
+                            <td>--</td>
+                        </tr>
+                        <tr>
+                            <td>Rabu</td>
+                            <td>4 Maret</td>
+                            <td>Pemrograman Berorientasi Objek</td>
+                        </tr>
+                        <tr class="deadline">
+                            <td>Kamis</td>
+                            <td>5 Maret</td>
+                            <td>⚠️ Deadline Tugas</td>
+                        </tr>
+                        <tr>
+                            <td>Jumat</td>
+                            <td>6 Maret</td>
+                            <td>Praktikum Basis Data</td>
+                        </tr>
+                        <tr>
+                            <td>Sabtu</td>
+                            <td>7 Maret</td>
+                            <td>--</td>
+                        </tr>
+                        <tr>
+                            <td>Minggu</td>
+                            <td>8 Maret</td>
+                            <td>--</td>
+                        </tr>
+                    </table>
+                </article>
+            </section>
+
+            <aside>
+                <h3>Informasi Mahasiswa</h3>
+                <table>
+                    <tr><td>Nama</td>    <td>: Anindya Pandu Kinasih</td></tr>
+                    <tr><td>NIU</td>     <td>: 557134</td></tr>
+                    <tr><td>Prodi</td>   <td>: Teknologi Rekayasa Perangkat Lunak</td></tr>
+                    <tr><td>Semester</td><td>: 2</td></tr>
+                </table>
+            </aside>
+        </main>
+
+        <footer>2026 Dashboard Mahasiswa | Universitas Gadjah Mada</footer>
+    </body>
+</html>

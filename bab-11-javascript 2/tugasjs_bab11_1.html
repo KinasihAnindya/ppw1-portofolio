@@ -1,0 +1,24 @@
+<!-- Tulis code yg berisikan javascript berisikan prompt() meminta input 2 bilangan. 
+Kemudian buat cek kondisi kedua bilangan tersebut. Tampilkan hasilnya.  
+EX:  BILANGAN KE-1 LEBIH BESAR DARI BILANGAN KE-2   -->
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Tugas JavaScript 2</title>
+    </head>
+    <body>
+        <h1>Nomor 1</h1>
+        <script>
+            var x = parseInt(prompt("Bilangan ke-1: "))
+            var y = parseInt(prompt("Bilangan ke-2: "))
+
+            if (x > y) {
+                document.write("Bilangan ke-1 lebih besar dari bilangan ke-2.");
+            } else if (x < y) {
+                document.write("Bilangan ke-2 lebih besar dari bilangan ke-1.");
+            } else {
+                document.write("Bilangan ke-1 sama dengan bilangan ke-2");
+            }
+        </script>
+    </body>
+</html>

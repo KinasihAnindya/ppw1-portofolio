@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Tugas Kalkulator</title>
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+    </head>
+    </head>
+    <body>
+        <script>
+            var a = parseFloat(prompt("Masukkan Angka ke-1: "));
+            var b = parseFloat(prompt("Masukkan Angka ke-2: "));
+
+            var op = prompt("Pilih Operator (+, -, *, /, %, **)");
+            var hasil;
+
+            if (op == "+") {
+                hasil = a + b;
+            } else if (op == "-") {
+                hasil = a - b;
+            } else if (op == "*") {
+                hasil = a * b;
+            } else if (op == "/") {
+                hasil = a / b;
+            } else if (op == "%") {
+                hasil = a % b;
+            } else if (op == "**") {
+                hasil = a ** b;
+            } else {
+                hasil = "Operator Tidak Valid!";
+            }
+
+            document.write("<div class='container mt-5'>");
+            document.write("<div class='card p-4'>");
+            document.write("<h1 class='text-center'>Kalkulator</h1>");
+            document.write("<hr>");
+            document.write("<p>Angka 1 = " + a + "</p>");
+            document.write("<p>Angka 2 = " + b + "</p>");
+            document.write("<p>Operator = " + op + "</p>");
+            document.write("<p>Hasil = " + hasil + "</p>");
+            document.write("</div");
+            document.write("</div");
+        </script>
+    </body>
+</html>

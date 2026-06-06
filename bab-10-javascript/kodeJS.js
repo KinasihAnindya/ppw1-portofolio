@@ -1,0 +1,1 @@
+document.write('Selamat Pagi! Semoga Harimu Menyenangkan.')

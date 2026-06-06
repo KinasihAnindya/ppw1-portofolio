@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevProfile — Landing Page</title>
+</head>
+<body id="top">
+
+    <nav class="navbar">
+        <div class="nav-logo">DevProfile</div>
+        <div class="nav-links">
+            <a href="#">Home</a>
+            <a href="#">Projects</a>
+            <a href="#">About</a>
+            <a href="#">Contact</a>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-text">
+            <span class="hero-badge">✦ Platform Developer #1</span>
+            <h1 class="hero-title">Temukan Talent<br>Terbaik untuk<br>Proyekmu</h1>
+            <p class="hero-desc">Platform terpercaya untuk menghubungkan klien dengan system analyst, developer, dan desainer berpengalaman di seluruh Indonesia.</p>
+            <div class="hero-actions">
+                <button class="btn-primary">Mulai Sekarang</button>
+                <button class="btn-secondary">Lihat Portfolio</button>
+            </div>
+            <div class="hero-stats">
+                <div class="hstat">
+                    <span class="hstat-num">2.4K+</span>
+                    <span class="hstat-lbl">Talent Aktif</span>
+                </div>
+                <div class="hstat-divider"></div>
+                <div class="hstat">
+                    <span class="hstat-num">98%</span>
+                    <span class="hstat-lbl">Kepuasan Klien</span>
+                </div>
+                <div class="hstat-divider"></div>
+                <div class="hstat">
+                    <span class="hstat-num">500+</span>
+                    <span class="hstat-lbl">Proyek Selesai</span>
+                </div>
+            </div>
+        </div>
+ 
+    </section>
+
+    <section class="cards-section">
+        <div class="section-header">
+            <p class="section-label">Fitur Unggulan</p>
+            <h2 class="section-title">Kenapa Memilih DevProfile?</h2>
+        </div>
+ 
+        <div class="card-grid">
+            <div class="feature-card">
+                <div class="card-icon">🔍</div>
+                <h3 class="card-title">Pencarian Cerdas</h3>
+                <p class="card-desc">Temukan talent yang sesuai kebutuhan proyek dengan filter skill, lokasi, dan pengalaman kerja.</p>
+                <a href="#" class="card-link">Pelajari lebih →</a>
+            </div>
+            <div class="feature-card">
+                <div class="card-icon">🛡️</div>
+                <h3 class="card-title">Transaksi Aman</h3>
+                <p class="card-desc">Sistem escrow terpercaya memastikan pembayaran hanya diteruskan setelah pekerjaan selesai.</p>
+                <a href="#" class="card-link">Pelajari lebih →</a>
+            </div>
+            <div class="feature-card">
+                <div class="card-icon">💬</div>
+                <h3 class="card-title">Kolaborasi Real-time</h3>
+                <p class="card-desc">Chat, video call, dan manajemen tugas langsung dalam satu platform terintegrasi.</p>
+                <a href="#" class="card-link">Pelajari lebih →</a>
+            </div>
+            <div class="feature-card">
+                <div class="card-icon">📊</div>
+                <h3 class="card-title">Analitik Proyek</h3>
+                <p class="card-desc">Pantau progress, deadline, dan performa tim lewat dashboard yang mudah dipahami.</p>
+                <a href="#" class="card-link">Pelajari lebih →</a>
+            </div>
+            <div class="feature-card">
+                <div class="card-icon">🌐</div>
+                <h3 class="card-title">Jaringan Luas</h3>
+                <p class="card-desc">Ribuan talent dari Sabang sampai Merauke siap membantu mewujudkan ide digitalmu.</p>
+                <a href="#" class="card-link">Pelajari lebih →</a>
+            </div>
+            <div class="feature-card">
+                <div class="card-icon">🎓</div>
+                <h3 class="card-title">Talent Terverifikasi</h3>
+                <p class="card-desc">Setiap talent melewati proses verifikasi skill dan portofolio sebelum bergabung.</p>
+                <a href="#" class="card-link">Pelajari lebih →</a>
+            </div>
+        </div>
+    </section>
+ 
+    <footer class="footer">
+        <p class="footer-logo">DevProfile</p>
+        <p class="footer-about">Platform digital untuk menghubungkan klien dan talent terbaik di Indonesia.</p>
+        <p class="footer-copy">© 2025 DevProfile. All rights reserved.</p>
+    </footer>
+ 
+    <a href="#top" class="back-to-top">↑</a>
+ 
+</body>
+</html>
+ 
+<style>
+    *, *::before, *::after { box-sizing: border-box; }
+    ul { list-style: none; margin: 0; padding: 0; }
+ 
+    body {
+        margin: 0;
+        font-family: Arial, Helvetica, sans-serif;
+        background: linear-gradient(120deg, #dbeafe, #eff6ff);
+        color: #1e293b;
+    }
+
+    .navbar {
+        position: sticky;
+        top: 0;
+        z-index: 100;
+        display: flex;                       /* ✅ Flexbox */
+        justify-content: space-between;     /* ✅ logo kiri, menu kanan */
+        align-items: center;
+        padding: 16px 60px;
+        background: rgba(255,255,255,0.85);
+        backdrop-filter: blur(12px);
+        border-bottom: 1px solid #e2e8f0;
+        box-shadow: 0 2px 10px rgba(0,0,0,0.06);
+        box-sizing: border-box;
+        width: 100%;
+    }
+ 
+    .nav-logo {
+        font-size: 20px;
+        font-weight: 700;
+        color: #1e3a8a;
+    }
+ 
+    .nav-links {
+        display: flex;
+        gap: 36px;
+    }
+ 
+    .nav-links a {
+        text-decoration: none;
+        font-size: 14px;
+        font-weight: 500;
+        color: #475569;
+        transition: color 0.2s;
+    }
+ 
+    .nav-links a:hover { color: #2563eb; }
+
+    .hero {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 80px 60px;
+        max-width: 1200px;
+        margin: 0 auto;
+        text-align: center;
+    }
+ 
+    .hero-text {
+        max-width: 620px;
+    }
+ 
+    .hero-badge {
+        display: inline-block;
+        font-size: 12px;
+        font-weight: 600;
+        letter-spacing: 1px;
+        color: #2563eb;
+        background: rgba(37,99,235,0.08);
+        border: 1px solid rgba(37,99,235,0.2);
+        padding: 6px 14px;
+        border-radius: 20px;
+        margin-bottom: 20px;
+    }
+ 
+    .hero-title {
+        font-size: 52px;
+        font-weight: 700;
+        color: #1e3a8a;
+        line-height: 1.15;
+        margin: 0 0 20px;
+        letter-spacing: -1px;
+    }
+ 
+    .hero-desc {
+        font-size: 16px;
+        color: #64748b;
+        line-height: 1.7;
+        margin: 0 0 32px;
+    }
+ 
+    .hero-actions {
+        display: flex;
+        gap: 14px;
+        margin-bottom: 40px;
+        flex-wrap: wrap;
+    }
+ 
+    .btn-primary {
+        padding: 13px 32px;
+        border-radius: 900px;
+        border: none;
+        background: linear-gradient(120deg, #3b82f6, #2563eb);
+        color: white;
+        font-size: 14px;
+        font-weight: 600;
+        cursor: pointer;
+        font-family: Arial, Helvetica, sans-serif;
+        box-shadow: 0 4px 14px rgba(37,99,235,0.35);
+        transition: transform 0.15s, box-shadow 0.15s;
+    }
+ 
+    .btn-primary:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 6px 20px rgba(37,99,235,0.45);
+    }
+ 
+    .btn-secondary {
+        padding: 13px 32px;
+        border-radius: 900px;
+        border: 1.5px solid #bfdbfe;
+        background: white;
+        color: #2563eb;
+        font-size: 14px;
+        font-weight: 600;
+        cursor: pointer;
+        font-family: Arial, Helvetica, sans-serif;
+        transition: background 0.15s;
+    }
+ 
+    .btn-secondary:hover { background: #eff6ff; }
+ 
+    .hero-stats {
+        display: flex;
+        align-items: center;
+        gap: 24px;
+    }
+ 
+    .hstat { text-align: center; }
+ 
+    .hstat-num {
+        display: block;
+        font-size: 22px;
+        font-weight: 700;
+        color: #1e3a8a;
+    }
+ 
+    .hstat-lbl {
+        font-size: 12px;
+        color: #94a3b8;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+    }
+ 
+    .hstat-divider {
+        width: 1px;
+        height: 36px;
+        background: #e2e8f0;
+    }
+ 
+    .cards-section {
+        padding: 80px 60px;
+        max-width: 1200px;
+        margin: 0 auto;
+    }
+ 
+    .section-header {
+        text-align: center;
+        margin-bottom: 48px;
+    }
+ 
+    .section-label {
+        font-size: 12px;
+        font-weight: 700;
+        letter-spacing: 2px;
+        text-transform: uppercase;
+        color: #3b82f6;
+        margin: 0 0 8px;
+    }
+ 
+    .section-title {
+        font-size: 36px;
+        font-weight: 700;
+        color: #1e3a8a;
+        margin: 0;
+        letter-spacing: -0.5px;
+    }
+ 
+    .card-grid {
+        display: flex;            
+        flex-wrap: wrap;          
+        gap: 24px;
+    }
+ 
+    .feature-card {
+        flex: 1 1 280px;          
+        background: white;
+        border-radius: 24px;
+        padding: 28px;
+        box-shadow: 0 4px 20px rgba(0,0,0,0.07);
+        transition: transform 0.2s, box-shadow 0.2s;
+    }
+ 
+    .feature-card:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 10px 30px rgba(37,99,235,0.12);
+    }
+ 
+    .card-icon {
+        font-size: 32px;
+        margin-bottom: 16px;
+    }
+ 
+    .card-title {
+        font-size: 17px;
+        font-weight: 700;
+        color: #1e3a8a;
+        margin: 0 0 10px;
+    }
+ 
+    .card-desc {
+        font-size: 14px;
+        color: #64748b;
+        line-height: 1.65;
+        margin: 0 0 16px;
+    }
+ 
+    .card-link {
+        font-size: 13px;
+        font-weight: 600;
+        color: #2563eb;
+        text-decoration: none;
+    }
+ 
+    .card-link:hover { text-decoration: underline; }
+ 
+    .footer {
+        background: #1e3a8a;
+        text-align: center;
+        padding: 40px 60px;
+    }
+ 
+    .footer-logo {
+        font-size: 20px;
+        font-weight: 700;
+        color: white;
+        margin: 0 0 8px;
+    }
+ 
+    .footer-about {
+        font-size: 14px;
+        color: #93c5fd;
+        margin: 0 0 24px;
+    }
+ 
+    .footer-copy {
+        font-size: 12px;
+        color: #3b5fa0;
+        margin: 0;
+        border-top: 1px solid rgba(255,255,255,0.1);
+        padding-top: 20px;
+    }
+
+    .back-to-top {
+        position: fixed;
+        bottom: 28px;
+        right: 28px;
+        z-index: 200;
+        width: 44px;
+        height: 44px;
+        border-radius: 50%;
+        background: linear-gradient(120deg, #3b82f6, #2563eb);
+        color: white;
+        font-size: 18px;
+        text-decoration: none;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        box-shadow: 0 4px 14px rgba(37,99,235,0.4);
+    }
+ 
+    @media (max-width: 768px) {
+ 
+        .navbar {
+            padding: 14px 20px;
+        }
+ 
+        .nav-links { gap: 20px; }
+ 
+        .hero {
+            flex-direction: column;
+            padding: 40px 20px;
+            text-align: center;
+        }
+ 
+        .hero-text { max-width: 100%; }
+ 
+        .hero-title { font-size: 36px; }
+ 
+        .hero-actions { justify-content: center; }
+ 
+        .hero-stats { justify-content: center; }
+ 
+        .cards-section { padding: 48px 20px; }
+ 
+        .card-grid { gap: 16px; }
+ 
+        .feature-card { flex: 1 1 100%; }
+ 
+        .footer { padding: 40px 20px 0; }
+ 
+        .footer-inner {
+            flex-direction: column;
+            gap: 32px;
+        }
+ 
+        .section-title { font-size: 26px; }
+    }
+</style>
